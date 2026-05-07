@@ -69,7 +69,7 @@ compile_and_run.bat
 
 1. **CUDA Compilation Error**: Ensure CUDA Toolkit is installed and `nvcc` is in PATH
 2. **GPU Not Found**: Verify NVIDIA GPU drivers are installed
-3. **Port 3001 in use**: Change PORT in backend/server.js
+3. **Port 3001 in use**: Change PORT in backend/server.js .
 4. **CORS Issues**: Backend includes CORS middleware for React frontend
 
 ## Architecture
